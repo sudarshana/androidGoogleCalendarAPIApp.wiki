@@ -8,7 +8,7 @@
 3. Connect the device to the computer (a Mac in this case). Agree to the MAC address yadda yadda. Select the device while choosing deployment target during Run.
 
 ##### Notes
-1. Was trying to call the Google Calendar API, using the Nexus 5X API in the emulator. It needed Google Services updated - was not able to get it working on the virtual device. Works on the tab.
+1. Was trying to call the Google Calendar API, using the Nexus 5X API in the emulator. It needed Google Services updated - was not able to get it working on the virtual device. Works on the Tab.
 
 2. Turns out some Android devices do not like 5GHz wifi networks. We need to have a 2.4GHz wifi around.
 
