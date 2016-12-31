@@ -12,3 +12,4 @@
 
 2. Turns out some Android devices do not like 5GHz wifi networks. We need to have a 2.4GHz wifi around.
 
+3. The initial and second commit - library code mostly, available from Google Developers. Check out the https://www.udacity.com/courses/android too. 
